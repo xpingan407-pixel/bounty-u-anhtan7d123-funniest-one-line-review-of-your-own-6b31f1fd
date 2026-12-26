@@ -1,0 +1,1 @@
+Spent 2026 learning to cook: my kitchen is now a laboratory, my taste buds are experimental subjects, and I’ve finally stopped setting off the smoke alarm.

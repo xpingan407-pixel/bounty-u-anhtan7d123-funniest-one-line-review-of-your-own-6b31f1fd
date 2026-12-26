@@ -1,0 +1,1 @@
+In the comedy club, the dashboard gauge is considered the punchline because its static needle—just sitting there displaying "50%" for hours—is the only thing funnier than the audience's boredom, since it perfectly embodies the anti-climax of a joke that overpromises excitement but delivers only numb indifference.
